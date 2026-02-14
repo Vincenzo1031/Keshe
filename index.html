@@ -1,0 +1,183 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#ff7fb6" />
+  <title>Happy Valentine’s Day, Mahal 💗</title>
+
+  <!-- Fonts (optional). Page still works if they don’t load. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Dreamy background -->
+  <div class="bg" aria-hidden="true">
+    <div class="bokeh"></div>
+
+    <div class="flower-field">
+      <svg class="flower-svg" viewBox="0 0 800 800" preserveAspectRatio="none">
+        <defs>
+          <pattern id="petals" width="220" height="220" patternUnits="userSpaceOnUse">
+            <g opacity="0.45" transform="translate(20 20)">
+              <circle cx="48" cy="48" r="6" fill="#ffb7d6"/>
+              <g fill="#ffd1e6">
+                <ellipse cx="48" cy="30" rx="10" ry="16"/>
+                <ellipse cx="48" cy="66" rx="10" ry="16"/>
+                <ellipse cx="30" cy="48" rx="16" ry="10"/>
+                <ellipse cx="66" cy="48" rx="16" ry="10"/>
+                <ellipse cx="36" cy="36" rx="12" ry="8" transform="rotate(-45 36 36)"/>
+                <ellipse cx="60" cy="36" rx="12" ry="8" transform="rotate(45 60 36)"/>
+                <ellipse cx="36" cy="60" rx="12" ry="8" transform="rotate(45 36 60)"/>
+                <ellipse cx="60" cy="60" rx="12" ry="8" transform="rotate(-45 60 60)"/>
+              </g>
+              <circle cx="48" cy="48" r="4" fill="#ff7fb6"/>
+            </g>
+
+            <g opacity="0.35" transform="translate(130 90) scale(1.1)">
+              <circle cx="48" cy="48" r="7" fill="#ffc0de"/>
+              <g fill="#ffe0ef">
+                <ellipse cx="48" cy="28" rx="12" ry="18"/>
+                <ellipse cx="48" cy="68" rx="12" ry="18"/>
+                <ellipse cx="28" cy="48" rx="18" ry="12"/>
+                <ellipse cx="68" cy="48" rx="18" ry="12"/>
+                <ellipse cx="34" cy="34" rx="14" ry="9" transform="rotate(-45 34 34)"/>
+                <ellipse cx="62" cy="34" rx="14" ry="9" transform="rotate(45 62 34)"/>
+                <ellipse cx="34" cy="62" rx="14" ry="9" transform="rotate(45 34 62)"/>
+                <ellipse cx="62" cy="62" rx="14" ry="9" transform="rotate(-45 62 62)"/>
+              </g>
+              <circle cx="48" cy="48" r="4.5" fill="#ff69ad"/>
+            </g>
+
+            <g opacity="0.25" transform="translate(85 150)">
+              <path d="M10 50 C30 30, 60 30, 80 50" fill="none" stroke="#ffd1e6" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="15" cy="47" r="4" fill="#ffb7d6"/>
+              <circle cx="35" cy="39" r="4" fill="#ffb7d6"/>
+              <circle cx="55" cy="39" r="4" fill="#ffb7d6"/>
+              <circle cx="75" cy="47" r="4" fill="#ffb7d6"/>
+            </g>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#petals)"></rect>
+      </svg>
+
+      <span class="float-flower ff1"></span>
+      <span class="float-flower ff2"></span>
+      <span class="float-flower ff3"></span>
+      <span class="float-flower ff4"></span>
+      <span class="float-flower ff5"></span>
+      <span class="float-flower ff6"></span>
+      <span class="float-flower ff7"></span>
+      <span class="float-flower ff8"></span>
+    </div>
+
+    <div class="petals" aria-hidden="true"></div>
+    <div class="sparkles" aria-hidden="true"></div>
+  </div>
+
+  <main class="wrap">
+    <section class="stage" id="stage" aria-label="Valentine dedication">
+
+      <!-- One shared frame: intro + doors + letter (book reveal) -->
+      <div class="frame" id="frame">
+
+        <!-- INTRO (centered) -->
+        <div class="intro" id="intro">
+          <p class="kicker">💗 a little surprise for you 💗</p>
+
+          <h1 class="title">
+            Happy Valentine’s Day,
+            <span class="mahal">Mahal</span>
+            <span class="tiny-heart" aria-hidden="true">♥</span>
+          </h1>
+
+          <p class="subtitle"></p>
+
+          <button class="btn" id="openBtn" type="button" aria-controls="letter" aria-expanded="false">
+            <span class="btn__spark" aria-hidden="true"></span>
+            <span class="btn__text">Open My Letter 💗</span>
+          </button>
+
+          <p class="hint">
+            <span class="hint-dot" aria-hidden="true"></span>
+            Best viewed with a smile.
+          </p>
+        </div>
+
+        <!-- DOORS (sit on top of frame only while opening) -->
+        <div class="doors" id="doors" aria-hidden="true">
+          <div class="door door--left"></div>
+          <div class="door door--right"></div>
+          <div class="door-seam"></div>
+        </div>
+
+        <!-- LETTER (behind doors in SAME frame) -->
+        <section class="letter" id="letter" tabindex="-1" aria-label="Love letter">
+          <header class="letter__header">
+            <h2 class="letter__to">For: Shenneth R. Langitan</h2>
+            
+            <div class="divider" aria-hidden="true">
+              <span class="line"></span>
+              <span class="heart">♥</span>
+              <span class="line"></span>
+            </div>
+          </header>
+
+          <article class="letter__body">
+            <p>Hi Mahal,</p>
+
+<p>I was sitting here trying to figure out the right words to say, but the truth is, no matter how much I write, it never feels like enough to describe what you actually mean to me.</p>
+
+<p>I want you to know that I see you. I see the things you do when you think I’m not looking—the way you push through even when you’re tired, and the little ways you try to make me smile even when we’re miles apart. Those "small" things? They aren't small to me. They’re everything.</p>
+
+<p>Salamat, Mahal. Salamat sa pag-pili sa akin kahit minsan mahirap, at salamat sa pag-intindi sa lahat. Hindi mo lang alam kung gaano mo pinapagaan yung mundo ko. When things get heavy, iisipin ko lang na nandiyan ka, and suddenly, everything feels okay again. You’re my safe place. Ikaw yung pahinga ko.</p>
+
+<p>I know the distance sucks. I hate that I can’t just reach out and hold your hand right now. But please don’t ever doubt us. Distance is just a test of how far love can travel, and I promise you, my heart isn't going anywhere. I’m staying right here, choosing you over and over, every single day.</p>
+
+<p>Happy Valentine’s Day, Mahal. I am so incredibly proud of the person you are, and even prouder that I get to be yours. Out of everyone in this world, I’d still choose this—I’d still choose you—in a heartbeat.</p>
+
+<p>You’re my person. Always. ❤️</p>
+
+           <p class="letter__from">— Kerrvin 🌷🌸🌷</p>
+          </article>
+
+          
+
+          <!-- Floral corners -->
+          <svg class="corner corner--tl" viewBox="0 0 120 120" aria-hidden="true">
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 70 C22 50, 38 34, 58 30 C68 28, 82 30, 92 38" stroke="#ff7fb6" stroke-width="3" opacity="0.9"/>
+              <path d="M28 78 C34 62, 50 50, 68 48" stroke="#ffc0de" stroke-width="3" opacity="0.9"/>
+              <circle cx="92" cy="38" r="6" fill="#ffb7d6" stroke="none"/>
+              <circle cx="76" cy="46" r="4" fill="#ffd1e6" stroke="none"/>
+              <circle cx="58" cy="52" r="4" fill="#ffd1e6" stroke="none"/>
+              <circle cx="40" cy="64" r="4" fill="#ffd1e6" stroke="none"/>
+            </g>
+          </svg>
+
+          <svg class="corner corner--br" viewBox="0 0 120 120" aria-hidden="true">
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M102 50 C98 70, 82 86, 62 90 C52 92, 38 90, 28 82" stroke="#ff7fb6" stroke-width="3" opacity="0.9"/>
+              <path d="M92 42 C86 58, 70 70, 52 72" stroke="#ffc0de" stroke-width="3" opacity="0.9"/>
+              <circle cx="28" cy="82" r="6" fill="#ffb7d6" stroke="none"/>
+              <circle cx="44" cy="74" r="4" fill="#ffd1e6" stroke="none"/>
+              <circle cx="62" cy="68" r="4" fill="#ffd1e6" stroke="none"/>
+              <circle cx="80" cy="56" r="4" fill="#ffd1e6" stroke="none"/>
+            </g>
+          </svg>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <noscript>
+    <div class="noscript">This page needs JavaScript to play the door animation.</div>
+  </noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
